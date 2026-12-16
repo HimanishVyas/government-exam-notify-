@@ -1772,9 +1772,27 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5welNFTS1PUnMzWVJDVlVQY2xSeC00dU5zY3RLTURnVEJJTjJpc1hFemlESnY1VlpxVFA3cHhmTXhobHIzOE95NUh1Tlg0U0xzdVNEN29DWW4zUUdHeUYxSk0wX2Vqc2s5VlYw?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEUwRHVnN24xRXhjS2syOWpGV3dpRS1QcUdQQllBd3ZMNF9mZXc2MzNXUWw5ckJsYzd1X2hJT045NDhjUTJtMEtjaUVlaTE3cmFMMzNPampuM25rcnp1eGdUcWR5eVIxTFVISjF0RnpvR2lmVXVfQ1QtTkx3SXl3NkYyTURZQQ?oc=5",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlRvNDJLa0xvb1h4YmdSSEZ6RklNVDI1RWQxUHZPUG1ud3pKYjJsU0JhZHItVEI3RHZET3BBdC1heXpVMERtRUh4eHF0MG5aRmhqd0VsYjFGOVUzQTNjZ2lCSXIza3hld1JTX0pzYnJzRzNmRDdWM25RUlFiMlZwWk8wZ1pCZnlqb3ZnMWk1RHVhNGRYUk9sS3UxMzZoQmVab3hmeV9jVks3WTNMZ2ctZThLMzhVSDRPVWVfTXRFUXF1SVdITE1QY3dOb05NOXcteFFmaQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeGViczk5Wk8zaHg1bmc1eGstNmFNekpxTDFobWlvdVp6UHZwdGNCczRPNGpydVlkMlI4MWVyaGxtOUhiZjRQZ2RrMGU3UFItdkF0YXNfaUJvMWJaLVB0SXQxMzBNSmQyXzFmaTEteGdfalpTRVE?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeGViczk5Wk8zaHg1bmc1eGstNmFNekpxTDFobWlvdVp6UHZwdGNCczRPNGpydVlkMlI4MWVyaGxtOUhiZjRQZ2RrMGU3UFItdkF0YXNfaUJvMWJaLVB0SXQxMzBNSmQyXzFmaTEteGdfalpTRVE?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlCeHZoRFZxQjJTY2lRb3VpZFAtVk44TlZHTHc2LWdHNmV6OWc3Q2NCMDV1OGNWdElYTHptdjY3UVlNa1ZPaFdWNTN1amU4Y3pHay1JNHBFUk9wcVQzUGRpdWkyaV9hc0N6VDZYWTk1eDJRQjllNUtVaWJPUVpkb0k3c2ZRTTRFemtjdmM5S0pVOXBkZXFrTVE1Q0xVSlBmOEFfeUJ2TmtlN3RPWkhNRFpqMDNHeklzeFlXZtIBwgFBVV95cUxNUzdlNndXT0ZuR21acDNpSVJCRTY2YlQ1NGxpS0RPY3dkYXB3cEljcTFnR3BraF9ndERvMkRPck9KdEVMTGlXY0tMVldfM3NXOWp0Qmx0ZFI4WWhINzdCWFRMbzgxTzZYMUdwV2lDYkllN0RRNm5KSFMyMlZna0Z2Q0Y0X3RlZVJQNXBNZmxMTjRoWjYyTjlVVjRJMjdyakdac1cwM3VKai1EVTRQQV81Ty1KSFZuaVJRU3B1VGc4OFJYQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNN2FCY0NHLUhuMzRHYzFsUnlvWkNFaHI3cDJhRFpJYmJiNE03MDNUV3YyRHo3LVRab0lUZWZzS1gtekpWRjJ1U3N4X1dFY2JWcjZRUVkzZnU0bnJIa1dFcWdCazRjeHFsOE1YeW5fWDNjQVpiSkl4blhwVWdEb19EdEZXM2pETGdTUEtlMFoxN2o3YVJDWHhOeFpkZFl1SVNFaVI2U0dZb211YUgtOXlfNVc5WDl4MnZRNUdkRDZrRWVQNFFoNVdvaFYtclNQMGxfUk9MZGpWMHMwUFB3XzlrSXFJQ01xUzZLb0xzdWdiVXNGSnlrWGNzT3dYR3hHV1NWMS1wV1h0bTJjT0k?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkJqSlJMZmVvMkZ3bHNydTJNTHJUX1dZZU9MdWRnbGRjNHU2SDBKU1ZQV05YVC1RVEVuVUpTVVhMa3JTdktlY0hJS3V4V1RtNm1HeW1NaVJEX3JXN2hXenNKSm1MOFhxZTExb0FiRHVwSl9xWkFzLVRNZE8yV2tTQTdaVVM1SkM2NUt6TWxRbE5rOUFaX2k2d24wNDAxWlEwZC1zSkNfZ3pMZHhFSmdYVnlNNkc1emllVU1QZVBkd1JqcXBSWlVVRE93a1FnczM4N0k5bm40ZlltZHpx0gHjAUFVX3lxTFBiVV96T1hTWUdWOHY5akdkUjNDT2VKZnZqMGVGY3N6T3k1b29MSzZmQ3Z1RWk4cXYyQm1sSHhzdUwyZjk0OXNxM1JQVXhPVUpRcFVHa1k5ZjJHUFhhczZIcF85bWZPUnljRm9YMXhBeWN0R29MRlZpVGJ4SlloWkxIVUdvLXF0ckhBU2JIX3FzS0drSTYxczZ4Z1ZaSDB3VG1oTWlYOHMtRExZNU5DM1B3NlZSaHZtR0tZM1NuNHFYMnV1LTY5cjYzSDNnQUtEWTdDUTVCZkdyV2w5TkVGbEZjbHMw?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQS11RENSa0oxQlNLT3VuazhHMm1ycXZfQU42eGU0WTRjTWR5ajg1YlplcHN2c2o0amhqWGVPenlULU80eXh1Y3dJOXVZX2NiNkE1R2pCUDQ0NV9Gbm9oaDVmNlREYl93RnJFcnFmZkJ3ZnI5T2lHZ1g0bFlmUk43ZXFDNTc2N29jNkE1SlJIZ2Jlajkzb2txRFV1ZGtKMW9UZkRSbG1ud3ZPSTZXa0Q2U0tQdW9ac25NN2tZb3Y4b2xES0VU0gHKAUFVX3lxTE85aFRONFRIS3VrQ1JwQmt2a3JMT3lWTUpiYmFySVJlaVFZMkhEcHpnQWE2eVRaeWtQRUhvY2hjSlV5QzBYdmxVNUllNWwwZm9xdENvMGNQdFMzRlFENnppVENhbnkweHd2LXB2TGRwbnlqMmdrYWF4b05FaFRpZXZBQVBYUFBrWGhyUk5aOEM2a1NCbXZxZHlTaTBNaDZ2dHlTanlNZkk4bzNYMnp5dXB6R1U4ZDlWeGU3SUV2dW9rMmZ3cGJ0c1I5bnc?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DbGxITUlLYUlFSFU5bWE0b3NOa3E1SFlhaWtEUW5DZ2tkVlJhdkkxZ0tmbkt1VHRrVmE4MXZXYU5oOGZaLTJJLUxyVk44ZWlQd3cxbGt3THpWdi1mVXRlYVJWUDlrdG8waXg0TEhHd2ZLbEY0?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlJVVXdzZU9IWUlLNGN0eVp0T1hDUW1hc01TMjBDckFuNTZGSjE5ckNINFRPTW9ZNXhZUFFRb3E1WGhTaU9kRk9FVklfb0s4WUxIc3NuVVJNeW9HdGZ5bmFXOVc0Q212NUlJOVZyS0lSNThSWXQ3YktUdHRNc3FTamNYRnB0R2FO?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zZFlVeThaNG94YmJBcDh6VFNSVW1NNGl1THlQazZlR0FJVjdNXzNncGJtbEJDeUJaY0dMT2tJcmthZW9DckFRbld1VG8yMTBfTXl4ZzhCZjRMMWZQblNGUWRQWjEwaXZJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01VFJNLVNoQXBKamg2WFAyVFBGQTA0WnU5Nl9kRmxSdDg0RGtrVjhrb3FSRVFkeldrYU1obEktWnFVTkxSWU82QVM3cF9fVG9lNnZlTExYNnVaWXZIenAyZmhNbjJiLWcz?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LQmlRaHQ5b2Y5QVhVZkZsWFp3N0FsZ1c1eVRsSng5bTZuQWJETFBiRzJkQmcxY2lyb0treXZiOU0xdTk2RFRzTVJGUHJSRFdKb01DbnE5VnUwTHp5RnVqRkdn?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZ5ZzdBam1xSGMtTDhzZ0NhTjZScVp4Y1BIamJRVHlZRloxbUJfSkVhOU8xMHV6aEtOUW9tMW84b0FscmdjT3lHcmFkcGNpbGh3UWk2cl9SeURoVE9ESXN0UHpDWXg5Tkg0ZTlqWUR1VElFLU8xbnFlaHJISEJSLTRIYWF0LU41SFRWdFdCZ21oSnVlMVJuXzlpOFhsM1Nwem1UeWdmeVJEZFU4TDF1VEk0V2dZcVRPTmJHMUdqMnpfMFRUcGV4aXQwRUIwQ1E?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vdF9uRnZCTUo5UElpdXo1UVdPekZfemV5RllPeldpWk1wMThHU3FWVXp2Y2pBLTRnWGZsSkpzT1Jkb1JnOVJXN2tfaWQ1UUh1UHBzZG53bGNkZlU2Z3NJLUxvTzgtcGh6OHY0?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYVEtOWRGX0ZFZHBDZGQ0c2hnWHFjLVJteDBFc0tEeTRsZ0IyYkpGZVJmUTEwLU5jbE95Q1ljTEhhTDZYWnRRUC1nSFg1VGRVellvWVJ5emVUWXQyaUMzc2t1d3JhUXFaMFo2VGt2OTlKY2ZBcUdkdWUwQUdEVGNIYjlRTnhTWGJBWkxlRVVDMTlDSndpRFhPS283VkJydkNfSExFc19VNHZ4TGthWF8yR1YwejVEWlYyZ3Y5RXRJcG1xQ1FGYjVjTDIxd1VJVTBmTGpDU3dreFRTUdIB4AFBVV95cUxQc291VE80UDROVGtQVFhZcFVZaUxFWlhCR3ZwOGJIYkVfd0NEWUUtZVFxVjVxWE9hdHBMdWc2b2ZZMlYwZHpBSFFBUWE3V1VyZ0dDV2xISHVIQTF2UkREMGQtaXEwYzFaVXUxNUZSUThsLXlSakYwLTR2eHpCQmp1Nloya2phYm1lVnhWOXNuTWJmV2pzb25lcjNoZDI2b3hxQmZjOG9KVENXUlVzby1hX1A0SmxsVGZybWRkTVoydmRGZVVlQ0pibUR1Q2dHaE8xNmc4cTZDQTc0UHVqYWxXOQ?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpN1BtRXBpU2NmcDllUWJJd3ZKQTRJOF9mRGtHRjI1U29UZjhJcEJtVEtrdzBZX3pMcHAya2hCZWM4NkpHSzZXbWlPYjBSTS1FRWxDV2c1M25hT2FJeWt0Z0Jrc1JPSEcwZnJITnA1alo2WXRGSGdn?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeU15aG5UWW5sdjRuN2lXazVrU2ctY1MtZVQtNTZYYV9oOTVIRFFPQmpHaVB0emhxLW9fNHcyLWJLWlYwcXJsRV9NNEU4eFRERWktNF80VGZTTkZFYjJ2c1lKZHpyanRqNUp4b3RDcldJRDZmSlVpeXNYT2FNWnBuZi11R21xSENqcFJ2akJSRnBNcUVVTlV0WTdoLURjdzJFNnN1VURiSXo2SEw0V2RadGJTSWQzZi1IaWxOX0tyWjRCZkZsR1pKcUpUVWh5eWl6aFB6d2J3?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUjV2MzVVSVd1aEVPMTNpWm9wWlNrSjlBX3c5U3hYNV9CWE0zMEJJUVJmbno2VG1ockdka09JYnozdlYxZEprOFdlZmp0TUo0TXV4NXV3NXNLN1RHVWJFbVhjam03UHZSdGdtMGJVSFo0V2l0R3dNOXlHNlByN2xscmU3VTNNbnNDLUpGRkFtNlRmRkdxS3BhQ3lEOUxtZXdhLTZONm4tZ2gtOTdTV1VIZkpmUlNHaUxfM0Q2UU5BVdIBxwFBVV95cUxOUDlldWZWdEpPNlFISEJlb0ZoUEtvSDVfYVRZUW1tNWpmVTRXZE1wUFVYTHJBdW1UUzhONEtxOUpMY0ZaZW9PSXNIZXZyckdaN2hBQzhtNEwtY0hzZ041WF9DYy1nOURkbldNeEpTaUp4ZDY4d2l3SnB2VS1NRERpNWliZTB5NzdsT1N6MjNQcHB5TFBLV2g5TXR1SVRZNHhZd3dEM25ZY3U3Y0w2TW1odjdLUm1Jc2Z6TDNabkFnWEdNOEpUbkV3?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpaXRXN25tN1BmNVRQaThJS0NjN1VQZUlUeURabklCZWUtRlNvZjBfVUtXVWxHVlZIbUxlUWswdThxOXhWZy16RVBkUGJNZ0tyYlJFSWlLNTJEQlpaMURNc1FnVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE92WjFjMF80MHVWR2VqdkdNRGJiaXctcWdHbVdPdTBvMmxINFluZXdnVlVvcVhPV0NEZWJpdHJBQ2pWbjJPalExTGt2NlBOQTlYbGJObVFXc2ZSc3lYNnAyQXE0MkYyNGhROVJfV1JaNVhFZW5hc2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQclFnZWNGd1ItV2tQV05HWlFTUXZRNnpDcldzWFROMzBfQ2lneElyRlpLQ0dLXzNhOXNfOUZBZmswbS01ejczM1BwUWRyMFlLbDg4Q3NlaW1xX0pVTnpFUEl0ajZqc0x3Tk1ZM0RBMWFfNXNaZnY5dS1lQlktMnk4Vmx6WU8xN3RKdnc?oc=5"
   ],
-  "last_run_utc": "2026-12-15T23:42:38.187170+00:00",
+  "last_run_utc": "2026-12-16T14:46:20.665394+00:00",
   "exams": {
     "GPSC Computer Engineer": {
       "status": "active",
@@ -2009,6 +2027,27 @@
     "OJAS Gujarat": {
       "status": "active",
       "items": [
+        {
+          "title": "Gujarat Police announces recruitment for 3,000 Class-3 posts: Lok Rakshak accounts for 2,841 vacancies; app... - Bhaskar English",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlCeHZoRFZxQjJTY2lRb3VpZFAtVk44TlZHTHc2LWdHNmV6OWc3Q2NCMDV1OGNWdElYTHptdjY3UVlNa1ZPaFdWNTN1amU4Y3pHay1JNHBFUk9wcVQzUGRpdWkyaV9hc0N6VDZYWTk1eDJRQjllNUtVaWJPUVpkb0k3c2ZRTTRFemtjdmM5S0pVOXBkZXFrTVE1Q0xVSlBmOEFfeUJ2TmtlN3RPWkhNRFpqMDNHeklzeFlXZtIBwgFBVV95cUxNUzdlNndXT0ZuR21acDNpSVJCRTY2YlQ1NGxpS0RPY3dkYXB3cEljcTFnR3BraF9ndERvMkRPck9KdEVMTGlXY0tMVldfM3NXOWp0Qmx0ZFI4WWhINzdCWFRMbzgxTzZYMUdwV2lDYkllN0RRNm5KSFMyMlZna0Z2Q0Y0X3RlZVJQNXBNZmxMTjRoWjYyTjlVVjRJMjdyakdac1cwM3VKai1EVTRQQV81Ty1KSFZuaVJRU3B1VGc4OFJYQQ?oc=5",
+          "source": "Bhaskar English",
+          "published": "2026-11-20T03:38:31+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "Government jobs 2026: Over 5,000 Vacancies in BSF, Gujarat Police, SBI, Railways and IOCL; Check eligibility and last dates - Education Times",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNN2FCY0NHLUhuMzRHYzFsUnlvWkNFaHI3cDJhRFpJYmJiNE03MDNUV3YyRHo3LVRab0lUZWZzS1gtekpWRjJ1U3N4X1dFY2JWcjZRUVkzZnU0bnJIa1dFcWdCazRjeHFsOE1YeW5fWDNjQVpiSkl4blhwVWdEb19EdEZXM2pETGdTUEtlMFoxN2o3YVJDWHhOeFpkZFl1SVNFaVI2U0dZb211YUgtOXlfNVc5WDl4MnZRNUdkRDZrRWVQNFFoNVdvaFYtclNQMGxfUk9MZGpWMHMwUFB3XzlrSXFJQ01xUzZLb0xzdWdiVXNGSnlrWGNzT3dYR3hHV1NWMS1wV1h0bTJjT0k?oc=5",
+          "source": "Education Times",
+          "published": "2026-11-23T08:00:00+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "Gujarat Police Recruitment 2026: Lokrakshak Vacancies Increased to 12,752; 241 PSI Posts Announced - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkJqSlJMZmVvMkZ3bHNydTJNTHJUX1dZZU9MdWRnbGRjNHU2SDBKU1ZQV05YVC1RVEVuVUpTVVhMa3JTdktlY0hJS3V4V1RtNm1HeW1NaVJEX3JXN2hXenNKSm1MOFhxZTExb0FiRHVwSl9xWkFzLVRNZE8yV2tTQTdaVVM1SkM2NUt6TWxRbE5rOUFaX2k2d24wNDAxWlEwZC1zSkNfZ3pMZHhFSmdYVnlNNkc1emllVU1QZVBkd1JqcXBSWlVVRE93a1FnczM4N0k5bm40ZlltZHpx0gHjAUFVX3lxTFBiVV96T1hTWUdWOHY5akdkUjNDT2VKZnZqMGVGY3N6T3k1b29MSzZmQ3Z1RWk4cXYyQm1sSHhzdUwyZjk0OXNxM1JQVXhPVUpRcFVHa1k5ZjJHUFhhczZIcF85bWZPUnljRm9YMXhBeWN0R29MRlZpVGJ4SlloWkxIVUdvLXF0ckhBU2JIX3FzS0drSTYxczZ4Z1ZaSDB3VG1oTWlYOHMtRExZNU5DM1B3NlZSaHZtR0tZM1NuNHFYMnV1LTY5cjYzSDNnQUtEWTdDUTVCZkdyV2w5TkVGbEZjbHMw?oc=5",
+          "source": "Jagran Josh",
+          "published": "2026-11-24T08:00:00+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
         {
           "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process - Education Times",
           "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNS0JrWC0taDRESWJya2pzMUFkUVFLRHgzUDI3d3Bqdkw0bk9JajhKU1dibDN6V1Z2OFlWSXliWDhhcUVUTjJjYzZBcjdGOWhQWVlmOTdLRkVqMk9WVVFuRF9ZLVQyZVd4QkdTUGJOSWE4NHVDWkg0NDg2SG14TXlTZzh5NGdfWU51YkFUQjJzQ1ZuVGdBeDVTZlFNZUZZNTQ3WVBlSFF4bTdxNmxlX3djbkpIWVpQelh4LS1UZUxwX2xCSTlGRHJSZjFXdHZvSUd6LTBPNUNNVFg4TEFRQzJod2dsRE0yZnBsMVp6bkJCQXY0RmJXOXVndzdORUtlT3ZIZXQxSFV6ZTBCQUozUlk5Z3BHWE5JZHBZdExlS00tWlB3NjVTZVpkZFFYYTZZSXZHcDN4bzk0eEU3QQ?oc=5",
@@ -2336,6 +2375,27 @@
       "status": "active",
       "items": [
         {
+          "title": "NLC Junior Engineer Trainee Recruitment 2026, Short Notice Out for 74 Vacancies - Adda247",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlJVVXdzZU9IWUlLNGN0eVp0T1hDUW1hc01TMjBDckFuNTZGSjE5ckNINFRPTW9ZNXhZUFFRb3E1WGhTaU9kRk9FVklfb0s4WUxIc3NuVVJNeW9HdGZ5bmFXOVc0Q212NUlJOVZyS0lSNThSWXQ3YktUdHRNc3FTamNYRnB0R2FO?oc=5",
+          "source": "Adda247",
+          "published": "2026-12-16T05:57:31+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "JKSSB JE Recruitment 2026 Notification Out for 458 Posts, Check Eligibility, Selection Process - Career Power",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zZFlVeThaNG94YmJBcDh6VFNSVW1NNGl1THlQazZlR0FJVjdNXzNncGJtbEJDeUJaY0dMT2tJcmthZW9DckFRbld1VG8yMTBfTXl4ZzhCZjRMMWZQblNGUWRQWjEwaXZJ?oc=5",
+          "source": "Career Power",
+          "published": "2026-12-14T08:00:00+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "PSSSB JE Exam Date 2026 Out (Revised), Check New Schedule for 262 Vacancies - Career Power",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01VFJNLVNoQXBKamg2WFAyVFBGQTA0WnU5Nl9kRmxSdDg0RGtrVjhrb3FSRVFkeldrYU1obEktWnFVTkxSWU82QVM3cF9fVG9lNnZlTExYNnVaWXZIenAyZmhNbjJiLWcz?oc=5",
+          "source": "Career Power",
+          "published": "2026-12-10T08:00:00+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
           "title": "BEL Trainee Engineer Recruitment 2026 Notification Out, Apply Online For 155 Posts Till 20 December - Adda247",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOThyOGI2ck5hRjhOX2w2enVOTWp4NThMQTlNV3ZRVEUzTUY2engtcFl6UExyZURRM0JINWs1aTBYekV2clhwTlBFLV8xd196eEdISEhEbE1hM09jbG1YS0dOWFNobU1GU2NNZzlibFBTWUQ1TjJZVWRFT05MWl8xajVhTGg?oc=5",
           "source": "Adda247",
@@ -2453,27 +2513,6 @@
           "source": "Adda247",
           "published": "2026-11-24T13:09:56+00:00",
           "first_seen": "2026-11-25T13:24:11.420746+00:00"
-        },
-        {
-          "title": "TGPSC AEE Result 2026 Out, Check Selected Candidates List for Assistant Environmental Engineer - Adda247",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMXY4TTlETkdHVURZSm1kRnlBRElqRXFpZnpjdnZseGZETTAxZUU1YTVFTE5lZUZvbUdJOFVuZG9CMUVDUGE5SWt5MXlUTU1mZ1FMRmRPY1lwTlNXZ25KQ05OMXNVbHdob2cxcHhzYmdpNWhmZVlCaHZxVVdkY0M3S1hsTzlyZHBHYlFJSjV1U1AydUhIeWtpdDhxNXdXQndrSmdUZzZSRXB2VGxQSU5ydVNUWGN6eExJUlliR01JaEdLdURJNERWQTF3dkRyR2lpSWVnQnlEMWM2UlBjVDV6TjJvYXVPeFJ3TUZiZEsxUGJmTzdROFNDLVAzVmc3NTNtZEo3Vg?oc=5",
-          "source": "Adda247",
-          "published": "2026-11-23T07:56:47+00:00",
-          "first_seen": "2026-11-25T13:24:11.420746+00:00"
-        },
-        {
-          "title": "BHEL Trainee Recruitment 2026 Notification Out, Apply Online for 415 Engineer & Supervisor Trainee Posts - Adda247",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRbU5CYzUtVVpQdVdrUk11SGlsTnN4NUVlTndkdExLb0JLRmRqbC1ydjduOWxZM0dwd1BSVE8ydWlFa0pnaUZEMUlzYXhkbWtSMXBadGhzckQwU3lZdU5nM2M0eHhRV2RyYkxYZGVqSmhlcEt0TWlKckxR?oc=5",
-          "source": "Adda247",
-          "published": "2026-11-23T13:19:12+00:00",
-          "first_seen": "2026-11-23T13:32:53.296105+00:00"
-        },
-        {
-          "title": "SSC JE Answer Key 2026 OUT: Check Direct Link to Download Response Sheet PDF at ssc.gov.in - Jagran Josh",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSG41S1QyT0NzYk5jQnFQX3E0SmZEblFwMVRiRmp4eDZWNGgtSndDWWxObkdxWVJWOFFOeEFmZWhUSkx4aDBFWm1TSTBqQ3NaMDk2WG02R29WUFFrT090RldaWjA4NE5aLW1MZDZwd0wtUFkzXzZYM3g5LUNzalI3ZHQ4OGkyXzBFczdvVk1uRmRTajJnZzg1NzNrbUNpdXladUJydzlfeWhXc2NRdnM1RTJBdHU4a2JRbXdsd0IweFdfaXM0QVdDNWN3YkpnRk5uc1hCcjRUc3N0M03SAdsBQVVfeXFMTkhuNUtUMk9Dc2JOY0JxUF9xNEpmRG5RcDFUYkZqeHg2VjRoLUp3Q1lsTm5HcVlSVjhRTnhBZmVoVEpMeGgwRVptU0kwakNzWjA5NlhtNkdvVlBRa09PdEZXWlowODROWi1tTGQ2cHdMLVBZM182WDN4OS1Dc2pSN2R0ODhpMl8wRXM3b1ZNbkZkU2oyZ2c4NTcza21DaXV5WnVCcnc5X3loV3NjUXZzNUUyQXR1OGtiUW13bHdCMHhXX2lzNEFXQzVjd2JKZ0ZObnNYQnI0VHNzdDNN?oc=5",
-          "source": "Jagran Josh",
-          "published": "2026-11-19T13:25:31+00:00",
-          "first_seen": "2026-11-23T13:32:53.296105+00:00"
         }
       ]
     },
@@ -2534,6 +2573,13 @@
     "IBPS PO": {
       "status": "active",
       "items": [
+        {
+          "title": "IBPS PO 2026: Personality Test on November 30, Check Important Instructions - Sakshi Education",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZ5ZzdBam1xSGMtTDhzZ0NhTjZScVp4Y1BIamJRVHlZRloxbUJfSkVhOU8xMHV6aEtOUW9tMW84b0FscmdjT3lHcmFkcGNpbGh3UWk2cl9SeURoVE9ESXN0UHpDWXg5Tkg0ZTlqWUR1VElFLU8xbnFlaHJISEJSLTRIYWF0LU41SFRWdFdCZ21oSnVlMVJuXzlpOFhsM1Nwem1UeWdmeVJEZFU4TDF1VEk0V2dZcVRPTmJHMUdqMnpfMFRUcGV4aXQwRUIwQ1E?oc=5",
+          "source": "Sakshi Education",
+          "published": "2026-11-26T08:00:00+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
         {
           "title": "IBPS PO XVI 2026-27 Document Reprint Link Active, Download Application Form PDF - Bankersadda",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHhNOW14aktQZFBFWDg1WS01WXFUelpUamh1WVV4NC16LUxzTHVpZjllOHdNeTRJT252MG1SM3FJUzZsWExKNllCbl94NHhiZ3g3a2tyVnRTSHYydUlxak9wTjRmR1JMVC1GM1ZnTmpOdXU2RXpiX193NFZOVGhPSXVRYw?oc=5",
@@ -2802,6 +2848,20 @@
       "status": "active",
       "items": [
         {
+          "title": "RRB NTPC Graduate Admit Card 2026: Download CEN 06/2026 CBT Hall Ticket PDF at rrbdigialm.com – Link Here Shortly - Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYVEtOWRGX0ZFZHBDZGQ0c2hnWHFjLVJteDBFc0tEeTRsZ0IyYkpGZVJmUTEwLU5jbE95Q1ljTEhhTDZYWnRRUC1nSFg1VGRVellvWVJ5emVUWXQyaUMzc2t1d3JhUXFaMFo2VGt2OTlKY2ZBcUdkdWUwQUdEVGNIYjlRTnhTWGJBWkxlRVVDMTlDSndpRFhPS283VkJydkNfSExFc19VNHZ4TGthWF8yR1YwejVEWlYyZ3Y5RXRJcG1xQ1FGYjVjTDIxd1VJVTBmTGpDU3dreFRTUdIB4AFBVV95cUxQc291VE80UDROVGtQVFhZcFVZaUxFWlhCR3ZwOGJIYkVfd0NEWUUtZVFxVjVxWE9hdHBMdWc2b2ZZMlYwZHpBSFFBUWE3V1VyZ0dDV2xISHVIQTF2UkREMGQtaXEwYzFaVXUxNUZSUThsLXlSakYwLTR2eHpCQmp1Nloya2phYm1lVnhWOXNuTWJmV2pzb25lcjNoZDI2b3hxQmZjOG9KVENXUlVzby1hX1A0SmxsVGZybWRkTVoydmRGZVVlQ0pibUR1Q2dHaE8xNmc4cTZDQTc0UHVqYWxXOQ?oc=5",
+          "source": "Jagran Josh",
+          "published": "2026-12-13T07:21:12+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "RRB ALP Final Result 2026 Out, Download Zone-wise Merit List PDF - Adda247",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpN1BtRXBpU2NmcDllUWJJd3ZKQTRJOF9mRGtHRjI1U29UZjhJcEJtVEtrdzBZX3pMcHAya2hCZWM4NkpHSzZXbWlPYjBSTS1FRWxDV2c1M25hT2FJeWt0Z0Jrc1JPSEcwZnJITnA1alo2WXRGSGdn?oc=5",
+          "source": "Adda247",
+          "published": "2026-12-16T13:14:17+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
           "title": "RRB NTPC UG exam 2026: Tentative CBT 1 exam dates announced; check schedule details - India Today",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXh1dFc3X0dIMTJyekFpSVNmN1FhYWxFZ2U3UFFSeVFkRTJHWk5tc1pjVEV3d3ExSTE5aFdWX0FkODVFOWFxQmJyVmlVMzBtY1Z2UXlhN1hqWERieHVlVFktdy0wNFNNM1k4ZzN6aDUweV9DMjdzcW9jTkpDRlFnTl9FLTIxaWxMek03YmJFa1hQeTdveEN4ZHhrbTNxVl9lSWYwT3g5d2R5QTEtSXFhenFGMHVIMzl1MThzaUNkdDlKejlyaURreXlTdWhKSlk?oc=5",
           "source": "India Today",
@@ -2926,20 +2986,6 @@
           "source": "Career Power",
           "published": "2026-11-17T08:00:00+00:00",
           "first_seen": "2026-12-06T12:28:31.571594+00:00"
-        },
-        {
-          "title": "RRB NTPC Document Verification 2026 Dates Revised, CEN 05/2024 DV Schedule - Adda247",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jZXAzTk8wWlE0NktjNG84WWZiNXJBMHdTRVNGNGpVckxrcDRPbVFCOEwzOEFlMHFrX2J3MldtbWV2VC1rdGVXYmF4bVZ4TTlLNWotdGhwNHBDVU1EOEtFZmw2OWg2OE9TUVNuXw?oc=5",
-          "source": "Adda247",
-          "published": "2026-12-02T08:00:00+00:00",
-          "first_seen": "2026-12-05T12:30:46.552821+00:00"
-        },
-        {
-          "title": "RRB NTPC CEN 06/2026 CBT 1 Exam Schedule Released - ummid.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1ZpejV3c0hZVkZvUDREdFBXV05BWFNZRm5aUGZFZTdMOC0wVENzTVFSbk95V1Fkb0hyeTBNQWxUWmhPNkViZ1VWNGs3VmZUTDZETXJPakU5R0tCMmpFLTNzN1p2TExoNU5OYXU4NW0xdFZIYWVUZDk1VG90NVI4TGhUZ2tQVFdBZkwxbW4zVTg?oc=5",
-          "source": "ummid.com",
-          "published": "2026-12-02T11:00:00+00:00",
-          "first_seen": "2026-12-04T04:44:05.629583+00:00"
         }
       ]
     },
@@ -3186,6 +3232,20 @@
       "status": "active",
       "items": [
         {
+          "title": "UPSC Opens Applications For Direct Recruitment To Various Central Government Posts - NDTV",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUjV2MzVVSVd1aEVPMTNpWm9wWlNrSjlBX3c5U3hYNV9CWE0zMEJJUVJmbno2VG1ockdka09JYnozdlYxZEprOFdlZmp0TUo0TXV4NXV3NXNLN1RHVWJFbVhjam03UHZSdGdtMGJVSFo0V2l0R3dNOXlHNlByN2xscmU3VTNNbnNDLUpGRkFtNlRmRkdxS3BhQ3lEOUxtZXdhLTZONm4tZ2gtOTdTV1VIZkpmUlNHaUxfM0Q2UU5BVdIBxwFBVV95cUxOUDlldWZWdEpPNlFISEJlb0ZoUEtvSDVfYVRZUW1tNWpmVTRXZE1wUFVYTHJBdW1UUzhONEtxOUpMY0ZaZW9PSXNIZXZyckdaN2hBQzhtNEwtY0hzZ041WF9DYy1nOURkbldNeEpTaUp4ZDY4d2l3SnB2VS1NRERpNWliZTB5NzdsT1N6MjNQcHB5TFBLV2g5TXR1SVRZNHhZd3dEM25ZY3U3Y0w2TW1odjdLUm1Jc2Z6TDNabkFnWEdNOEpUbkV3?oc=5",
+          "source": "NDTV",
+          "published": "2026-12-15T08:32:45+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
+          "title": "UPSC EPFO APFC Preparation Tips 2026, Check Study Plan and Strategy - Adda247",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92WjFjMF80MHVWR2VqdkdNRGJiaXctcWdHbVdPdTBvMmxINFluZXdnVlVvcVhPV0NEZWJpdHJBQ2pWbjJPalExTGt2NlBOQTlYbGJObVFXc2ZSc3lYNnAyQXE0MkYyNGhROVJfV1JaNVhFZW5hc2c?oc=5",
+          "source": "Adda247",
+          "published": "2026-12-16T09:27:33+00:00",
+          "first_seen": "2026-12-16T14:46:20.665394+00:00"
+        },
+        {
           "title": "UPSC Opens Applications For Direct Recruitment To Government Posts - BW Education",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkE3T0dXcmEwNDNlc1kwbFJKNngtdzFvQ1A2QlhRaVJwNWh6UlZScUowUlF4Q01QZlFMZktGajhvSnBMUm94c05tX015elQtdDdQSEJJM2NFRDRlaTIzLTBZMVNWTzJiS0thRUVTb1k3aFZ6dk5yNTY0MHg4OGFvMGYtbVQxZzlmTDBzLU1LWi1ybUxZS3lBZUk0ZElKNDNUaU1LQXE1MDlvenJqdUE?oc=5",
           "source": "BW Education",
@@ -3310,20 +3370,6 @@
           "source": "Jagran Josh",
           "published": "2026-11-30T06:19:49+00:00",
           "first_seen": "2026-12-08T14:49:22.505598+00:00"
-        },
-        {
-          "title": "BPSC AEDO Notification 2026 Out for 935 Posts, Apply Online Begins - StudyIQ",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQkMxeDJ3T3FqcGVDLURzVmFFblNmTVlNMm55VF9uRlJYV3NDNEt6UFBGdmlCUVFJR2czc2piTmNiZjEzd0hYZXVZS3ZMcks3WUtET3ozeEI3SUVNX19wMTVkLUU4ZHBKdC1QS2N3?oc=5",
-          "source": "StudyIQ",
-          "published": "2026-12-01T08:00:00+00:00",
-          "first_seen": "2026-12-06T12:28:31.571594+00:00"
-        },
-        {
-          "title": "NDA 1 2027 Notification (OUT): Apply Online at upsconline.nic.in; Check Eligibility - Shiksha.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRnB0SmZmYmJoVC1KcmlpZUs0d040U2ZjSWhhdVRjQ0wzVHZxcmpuVVRhUXRnWXYyd2ctNTRmWFo3VEdzYVhtMjJrQlR2VWFLNFJOUTkyQ2pIVU1wVUJrdDRDTUZ5WEdHVWpCN2NXRDNxMGhLd0hkeEQ2cUZCb0hSY19BVi1iMDRhY0ctMm52Z2VRVHVDWU9sYVhtYkFDX0V2TFRpUVhsSnQ3Nmk1NGliY0NSX2s2c0s4Z05CWlRhQUF0dE5kbVZER2J3ZXhRN3UwQkVPRjJkTQ?oc=5",
-          "source": "Shiksha.com",
-          "published": "2026-12-02T13:31:08+00:00",
-          "first_seen": "2026-12-05T12:30:46.552821+00:00"
         }
       ]
     },
@@ -3397,13 +3443,6 @@
           "source": "LPU",
           "published": "2026-11-18T08:00:00+00:00",
           "first_seen": "2026-11-27T13:00:08.651815+00:00"
-        },
-        {
-          "title": "NFL Recruitment through GATE 2027 - Shiksha.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJHZzlIYnB1NTZuWUpuWHVJUDgyOGNUTHdSNnNsTHMtVmhMd2RKY2g4VzlQQm5MaVhtQnBsUmxBVVdaY1BkYXk0VkIybl9NVE5ScGtJZWIxTnR5VXIwRHdLdy1iZlExTVo1SDgtQUNIOEoxVTlYano4WlVaQjZLNEFTSWdoVEc1WVpMbHhqdw?oc=5",
-          "source": "Shiksha.com",
-          "published": "2026-11-01T07:00:00+00:00",
-          "first_seen": "2026-11-23T13:32:53.296105+00:00"
         }
       ]
     }
